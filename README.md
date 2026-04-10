@@ -2,7 +2,7 @@
 
 Monte carlo simulation of photons propagation in skin
 
-Anecdotally, the simulation time is reduced by over _400_ times vs an original model in `python`.
+Anecdotally, the simulation time is reduced by over _400_ times vs the original code in `python` that served as model.
 
 ## Quick Start
 ```
